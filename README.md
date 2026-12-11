@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="https://record-rotate.arkk200.workers.dev/?albums=Artist1:Album1,Artist2:Album2,Artist3:Album3,Artist4:Album4,Artist5:Album5&width=760&title=on" alt="Favorite Albums" />
+  <img src="https://record-rotate.arkk200.workers.dev/?albums=The%20Weeknd:After%20Hours,Tame%20Impala:Currents,Lana%20Del%20Rey:Born%20to%20Die,The%20Weeknd:Starboy,Frank%20Ocean:Blonde,Arctic%20Monkeys:AM&width=760&title=on" alt="Favorite Albums" />
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/Vinod_2/">
     <img src="https://leetcard.jacoblin.cool/Vinod_2?theme=dark&font=Fira%20Code&ext=contest" alt="Vinod_2 LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/Vinod_2?theme=catppuccinMocha&font=Fira%20Code&ext=contest" alt="LeetCode Contest Stats" />
   </a>
 </p>
